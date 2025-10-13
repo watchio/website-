@@ -211,7 +211,6 @@
 - **[Antigua and Barbuda](https://watchio.live/ag)** - Antiguan programming
 - **[Aruba](https://watchio.live/aw)** - Aruban content
 - **[Bahamas](https://watchio.live/bs)** - Bahamian channels
-- **[Barbados](https://watchio.live/bb)** - Barbadian programming (Note: bb not in sitemap)
 - **[Bermuda](https://watchio.live/bm)** - Bermudian content
 - **[Bonaire](https://watchio.live/bq)** - Bonaire programming
 - **[Brunei](https://watchio.live/bn)** - Bruneian channels
@@ -247,8 +246,7 @@
 - **[Cote d'Ivoire](https://watchio.live/ci)** - Ivorian programming
 - **[Equatorial Guinea](https://watchio.live/gq)** - Equatoguinean content
 - **[Faroe Islands](https://watchio.live/fo)** - Faroese channels
-- **[French Guiana](https://watchio.live/gf)** - (Note: not in sitemap)
-- **[Liechtenstein](https://watchio.live/li)** - (Note: not in sitemap)
+
 
 ## Blog Content
 
